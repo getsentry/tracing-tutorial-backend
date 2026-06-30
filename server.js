@@ -1,11 +1,10 @@
-const express = require("express");
-const productsRoute = require("./routes/products");
-const cors = require("cors");
+import express from "express";
+import cors from "cors";
+import productsRoute from "./routes/products.js";
 
 const app = express();
 
 app.use(express.static("public"));
-
 app.use(cors());
 
 app.get("/", (req, res) => {
@@ -18,12 +17,6 @@ app.get("/products/debug-sentry", (req, res) => {
 });
 
 app.use("/products", productsRoute);
-
-// const server = http.createServer((req, res) => {
-//     res.writeHead(200, { 'Content-Type': 'text/html' });
-//     res.write('<h1>Hello, Node.js HTTP Sever Here!</h1>');
-//     res.end();
-// });
 
 const port = 3001;
 
