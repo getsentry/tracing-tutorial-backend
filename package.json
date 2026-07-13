@@ -1,17 +1,15 @@
 {
-  "name": "node-backend",
+  "name": "tracing-tutorial-backend",
   "version": "1.0.0",
-  "description": "backend server",
-  "main": "index.js",
+  "description": "Sample Express backend for the Sentry getting-started tutorial.",
+  "type": "module",
+  "main": "server.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "start": "node server.js"
   },
-  "author": "akrawiec",
-  "license": "ISC",
+  "license": "MIT",
   "dependencies": {
-    "@sentry/node": "^8.32.0",
-    "@sentry/profiling-node": "^8.32.0",
     "cors": "^2.8.5",
-    "express": "^4.21.0"
+    "express": "^5.2.1"
   }
 }
